@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "GTA VI Radio",
+  "short_name": "GTA VI Radio",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#140e1b",
+  "theme_color": "#140e1b",
+  "icons": [
+    {
+      "src": "/GTA%20VI%20Radio%20Logo.jpeg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
